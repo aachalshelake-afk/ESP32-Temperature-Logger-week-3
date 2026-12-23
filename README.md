@@ -65,6 +65,17 @@ Project Status
 
 Week 3 implementation is in progress. Web dashboard and cloud integration are being developed and tested.
 
+Project Files
+sketch.ino – Main ESP32 program.
+diagram.json – Circuit diagram and connections.
+libraries.txt – Required library information.
+partitions.csv – ESP32 flash partition configuration.
+
+Wokwi Simulation
+
+Click here to view the ESP32 Temperature Logger project
+https://wokwi.com/projects/484188686751577089
+
 Author
 
 Aachal Shelake
